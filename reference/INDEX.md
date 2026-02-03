@@ -7,21 +7,21 @@ created_at: "2026-01-29"
 
 This folder holds reference material that supports the journey (frameworks, notes, mappings).
 
-## Imported (from Kointeligencja workspace)
+## Methodology Resources
 These are copied in to make this project self-contained:
-- `from-kointeligencja/sop-framework/` — the SOP master prompt system (modular)
-- `reference/from-kointeligencja/sop-framework/06-transcript-enrichment/MAPPING.md` — transcript-backed evidence map
-- `reference/from-kointeligencja/self-driving-business/` — unified stage model + mappings
-- `reference/from-kointeligencja/knowledge/` — per-video distilled notes
+- `sop-methodology/` — the SOP master prompt system (modular)
+- `reference/sop-methodology/06-transcript-enrichment/MAPPING.md` — transcript-backed evidence map
+- `reference/stage-model/` — unified stage model + mappings
+- `reference/insights/` — per-video distilled notes
 
-## Imported (from PIP-BOY workspace)
+## Decision Frameworks
 These strengthen decision-making around automation, readiness, and adoption:
-- `reference/from-pip-boy/INDEX.md` — entrypoint for the PIP‑BOY pack
-- `reference/from-pip-boy/automation-decision-framework/` — DIY/AUGMENT/AUTOMATE decision tree (with node deep dives)
-- `reference/from-pip-boy/flowcharts/` — long-form flow copies (task/knowledge/readiness/mistakes/strategy)
+- `reference/decision-frameworks/INDEX.md` — entrypoint for the Automation Triage pack
+- `reference/decision-frameworks/automation-decision-framework/` — DIY/AUGMENT/AUTOMATE decision tree (with node deep dives)
+- `reference/decision-frameworks/flowcharts/` — long-form flow copies (task/knowledge/readiness/mistakes/strategy)
 
 ## Imported (from IMDA MGF for Agentic AI)
 Agent governance guidance (solo + organisation):
-- `reference/from-imda/INDEX.md` — entrypoint
-- `reference/from-imda/agentic-ai-safety-procedures-solo-vs-org.md` — practical procedures
-- `reference/from-imda/agentic-ai-introduction-checklists.md` — operational checklists
+- `reference/agent-governance/INDEX.md` — entrypoint
+- `reference/agent-governance/agentic-ai-safety-procedures-solo-vs-org.md` — practical procedures
+- `reference/agent-governance/agentic-ai-introduction-checklists.md` — operational checklists

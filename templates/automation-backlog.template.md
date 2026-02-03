@@ -14,8 +14,8 @@ Rule: only promote items to “AUTOMATE” after:
 - risk is acceptable and mitigations exist.
 
 Reference frameworks:
-- Task triage: `reference/from-pip-boy/automation-decision-framework/frameworks/frequency-analysis/index.md`
-- Augmentation spectrum: `reference/from-pip-boy/automation-decision-framework/outcomes/augment.md`
+- Task triage: `reference/decision-frameworks/automation-decision-framework/frameworks/frequency-analysis/index.md`
+- Augmentation spectrum: `reference/decision-frameworks/automation-decision-framework/outcomes/augment.md`
 
 ## Backlog table
 

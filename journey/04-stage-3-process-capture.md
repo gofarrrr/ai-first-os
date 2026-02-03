@@ -19,12 +19,12 @@ Capture methods (from sources):
 - PDF: `sources/Self-Driving Business Handover.md` (Knowledge Extraction & SOP Creation section)
 
 Process triage (what to automate vs augment vs DIY):
-- Use the PIP‑BOY task triage framework to classify each process after capture:
-  - `reference/from-pip-boy/automation-decision-framework/frameworks/frequency-analysis/index.md`
+- Use the Automation Triage task triage framework to classify each process after capture:
+  - `reference/decision-frameworks/automation-decision-framework/frameworks/frequency-analysis/index.md`
   - Especially the “gates”: steps, success criteria, judgment, risk.
 
 Optional (deep dive):
-- Knowledge extraction + distribution flow: `reference/from-pip-boy/flowcharts/COPY-KNOWLEDGE.md`
+- Knowledge extraction + distribution flow: `reference/decision-frameworks/flowcharts/COPY-KNOWLEDGE.md`
 
 Estimated time:
 - 60–120 minutes (to draft the inventory)

@@ -21,10 +21,10 @@ Definition of done (minimum):
 Reference (grounding):
 - PDF: `sources/Self-Driving Business Handover.md` (AI agents & autonomous systems section)
 - YouTube: `sources/youtube-pack/transcripts/Build a Business That Runs Itself - 5 Stages of AI Integration.md` (stage 4 vs stage 5)
-- Task triage (DIY/AUGMENT/AUTOMATE): `reference/from-pip-boy/automation-decision-framework/frameworks/frequency-analysis/index.md`
-- Augmentation spectrum: `reference/from-pip-boy/automation-decision-framework/outcomes/augment.md`
-- Governance sources (optional): `sources/pip-boy/INDEX.md`
-- Agent governance framework (recommended): `reference/from-imda/INDEX.md`
+- Task triage (DIY/AUGMENT/AUTOMATE): `reference/decision-frameworks/automation-decision-framework/frameworks/frequency-analysis/index.md`
+- Augmentation spectrum: `reference/decision-frameworks/automation-decision-framework/outcomes/augment.md`
+- Governance sources (optional): `sources/automation-triage/INDEX.md`
+- Agent governance framework (recommended): `reference/agent-governance/INDEX.md`
 
 ## Guardrail
 If the workflow changes external state, require explicit approval checkpoints.

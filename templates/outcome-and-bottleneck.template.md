@@ -11,7 +11,7 @@ Use this if you’re unsure whether AI is mostly:
 - a business-model threat (headwind).
 
 Reference:
-- `reference/from-pip-boy/flowcharts/COPY-STRATEGY.md` (atoms vs bits, contestability, “sell judgment not tokens”)
+- `reference/decision-frameworks/flowcharts/COPY-STRATEGY.md` (atoms vs bits, contestability, “sell judgment not tokens”)
 
 - Are we primarily moving atoms (physical execution) or bits (digital deliverables)?
 - Can customers easily compare and switch providers?

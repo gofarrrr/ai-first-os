@@ -8,8 +8,8 @@ version: "0.1"
 This document defines how agents are allowed to operate in this organisation.
 
 Primary reference (IMDA MGF adaptation):
-- `reference/from-imda/agentic-ai-safety-procedures-solo-vs-org.md`
-- `reference/from-imda/agentic-ai-introduction-checklists.md`
+- `reference/agent-governance/agentic-ai-safety-procedures-solo-vs-org.md`
+- `reference/agent-governance/agentic-ai-introduction-checklists.md`
 
 Related:
 - `templates/automation-backlog.template.md` (promotion checklist)

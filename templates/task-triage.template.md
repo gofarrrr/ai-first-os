@@ -7,8 +7,8 @@ version: "0.1"
 
 Goal: make a **clear, defensible** call on whether a task should be automated, augmented, or kept manual.
 
-Reference framework (PIP‑BOY):
-- `reference/from-pip-boy/automation-decision-framework/frameworks/frequency-analysis/index.md`
+Reference framework (Automation Triage):
+- `reference/decision-frameworks/automation-decision-framework/frameworks/frequency-analysis/index.md`
 
 ## Task
 - Task name:

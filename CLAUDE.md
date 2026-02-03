@@ -31,10 +31,10 @@ If the user wants the “zip install” experience, run onboarding first via:
 - Keep everything inside this folder. No dumping files elsewhere.
 
 ## Built-in decision frameworks (use them)
-- For “should we automate this?” decisions, use the PIP‑BOY triage framework:
-  - `reference/from-pip-boy/automation-decision-framework/frameworks/frequency-analysis/index.md`
+- For “should we automate this?” decisions, use the Automation Triage triage framework:
+  - `reference/decision-frameworks/automation-decision-framework/frameworks/frequency-analysis/index.md`
 - For common adoption failure modes, use:
-  - `reference/from-pip-boy/flowcharts/COPY-MISTAKES.md`
+  - `reference/decision-frameworks/flowcharts/COPY-MISTAKES.md`
 
 ## Interaction protocol (default)
 When decisions are needed:

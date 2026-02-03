@@ -7,8 +7,8 @@ version: "0.1"
 
 Use this when AI adoption feels “stuck”: pilots don’t ship, tools go unused, or risk blocks everything.
 
-Reference (PIP‑BOY):
-- `reference/from-pip-boy/flowcharts/COPY-MISTAKES.md`
+Reference (Automation Triage):
+- `reference/decision-frameworks/flowcharts/COPY-MISTAKES.md`
 
 ## Symptoms (check what’s true)
 - [ ] Pilots never reach production

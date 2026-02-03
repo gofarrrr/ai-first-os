@@ -28,7 +28,7 @@ Definition of done (minimum):
 Reference (grounding):
 - PDF: `sources/Self-Driving Business Handover.md` (Protocols / trigger phrases section)
 - YouTube: `sources/youtube-pack/transcripts/How AI Creates SOPs in Minutes (ft. Hayden Miyamoto).md`
-- Optional advanced prompts: `reference/from-kointeligencja/sop-framework/05-advanced-prompts/`
+- Optional advanced prompts: `reference/sop-methodology/05-advanced-prompts/`
 
 ## Next
 `journey/04-stage-3-process-capture.md`

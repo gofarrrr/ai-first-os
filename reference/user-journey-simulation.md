@@ -88,7 +88,7 @@ Pass/fail:
 ### What we included (good)
 - PDF is included in `sources/` as both `.pdf` and `.md` (searchable).
 - Raw YouTube transcripts are included in `sources/youtube-pack/transcripts/`.
-- Extracted SOP framework + transcript evidence map are included under `reference/from-kointeligencja/`.
+- Extracted SOP framework + transcript evidence map are included under `reference/methodology/`.
 
 ### Potential improvements (next iteration)
 1) Add “curated reading list” per stage (3–5 links max) so users don’t drown in reference material.

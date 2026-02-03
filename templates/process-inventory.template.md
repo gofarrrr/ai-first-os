@@ -23,8 +23,8 @@ For each, capture:
 - “Should-be” notes (improvements)
 
 ## Automation triage (DIY / AUGMENT / AUTOMATE)
-After you fill the table, classify each process using the PIP‑BOY decision framework:
-- `reference/from-pip-boy/automation-decision-framework/frameworks/frequency-analysis/index.md`
+After you fill the table, classify each process using the Automation Triage decision framework:
+- `reference/decision-frameworks/automation-decision-framework/frameworks/frequency-analysis/index.md`
 
 Minimum gates:
 - Do we know the steps? (if not: augment the understanding first)

@@ -34,8 +34,8 @@ Start with: `work/04-sops/README.md`
 
 Reference (grounding):
 - YouTube: `sources/youtube-pack/transcripts/How AI Creates SOPs in Minutes (ft. Hayden Miyamoto).md`
-- SOP structure pack (imported): `reference/from-kointeligencja/sop-framework/04-sop-levels/`
-- Evidence map: `reference/from-kointeligencja/sop-framework/06-transcript-enrichment/MAPPING.md`
+- SOP structure pack (imported): `reference/sop-methodology/04-sop-levels/`
+- Evidence map: `reference/sop-methodology/06-transcript-enrichment/MAPPING.md`
 
 ## Next
 `journey/06-stage-5-deploy-and-train.md`

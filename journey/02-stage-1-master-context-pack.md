@@ -27,7 +27,7 @@ Definition of done (minimum):
 Reference (grounding):
 - PDF: `sources/Self-Driving Business Handover.md` (Part 2: master prompt structure)
 - YouTube: `sources/youtube-pack/transcripts/The Master Prompt Method Unlock AI’s Full Potential (Part 1).md`
-- Evidence map (optional): `reference/from-kointeligencja/sop-framework/06-transcript-enrichment/MAPPING.md`
+- Evidence map (optional): `reference/sop-methodology/06-transcript-enrichment/MAPPING.md`
 
 ## Next
 `journey/03-stage-2-protocols-pack.md`

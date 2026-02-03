@@ -34,7 +34,7 @@ Template:
 Reference (grounding):
 - PDF: `sources/Self-Driving Business Handover.md` (read the “Implementation Roadmap” + “Knowledge Extraction & SOP Creation” sections)
 - YouTube: `sources/youtube-pack/transcripts/Answer These 8 Questions Before You Implement AI.md`
-- Optional strategy fork (atoms vs bits): `reference/from-pip-boy/flowcharts/COPY-STRATEGY.md`
+- Optional strategy fork (atoms vs bits): `reference/decision-frameworks/flowcharts/COPY-STRATEGY.md`
 
 ## Next
 `journey/02-stage-1-master-context-pack.md`

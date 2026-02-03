@@ -64,7 +64,7 @@ Otherwise infer “organisation install”.
 
 Regardless of type:
 - apply IMDA-style agent safety gates for any agentic actions.
-  - `reference/from-imda/INDEX.md`
+  - `reference/agent-governance/INDEX.md`
 
 Write the classification + reasoning into `work/00b-risk-and-readiness.md`.
 
@@ -87,6 +87,6 @@ Then ask:
 
 - Journey overview: `journey/00-start-here.md`
 - Manual fallback: `journey/00a-onboarding-and-routing.md`
-- Task triage (DIY/AUGMENT/AUTOMATE): `reference/from-pip-boy/automation-decision-framework/frameworks/frequency-analysis/index.md`
-- Agent governance: `reference/from-imda/INDEX.md`
+- Task triage (DIY/AUGMENT/AUTOMATE): `reference/decision-frameworks/automation-decision-framework/frameworks/frequency-analysis/index.md`
+- Agent governance: `reference/agent-governance/INDEX.md`
 

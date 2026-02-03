@@ -23,7 +23,7 @@ Definition of done (minimum):
 Reference (grounding):
 - PDF: `sources/Self-Driving Business Handover.md` (Implementation Roadmap / clarity board section)
 - YouTube: `sources/youtube-pack/transcripts/We Taught AI to 100+ Companies - Here's What We Learned.md`
-- Adoption mistakes diagnostic (optional): `reference/from-pip-boy/flowcharts/COPY-MISTAKES.md`
+- Adoption mistakes diagnostic (optional): `reference/decision-frameworks/flowcharts/COPY-MISTAKES.md`
 
 ## Next
 `journey/07-stage-6-automation-and-agents.md`
