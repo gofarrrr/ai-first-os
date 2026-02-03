@@ -1,0 +1,28 @@
+# AI-First OS .gitignore
+# Keep templates clean, ignore client/practice data in work/
+
+# Ignore all working files (generated during install)
+work/*.md
+work/**/*.md
+
+# Keep folder structure
+!work/README.md
+!work/notes/README.md
+!work/04-sops/README.md
+
+# Sources may contain client-specific files
+sources/*
+!sources/README.md
+!sources/.gitkeep
+
+# Outputs are client-specific
+outputs/*
+!outputs/README.md
+!outputs/.gitkeep
+
+# macOS
+.DS_Store
+
+# Editor
+*.swp
+*~
